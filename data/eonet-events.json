@@ -4,6 +4,108 @@
 	"link": "https://eonet.gsfc.nasa.gov/api/v3/events",
 	"events": [
 		{
+			"id": "EONET_26791",
+			"title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "5 Miles SE from Piedmont, AL",
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000537"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 567.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-11-25T10:43:00Z",
+					"type": "Point", 
+							"coordinates": [ -85.567703, 33.877067 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_26792",
+			"title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "11 Miles NE from Oxford, MS",
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000751"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 563.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-11-24T10:44:00Z",
+					"type": "Point", 
+							"coordinates": [ -89.405333, 34.478889 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_26793",
+			"title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3541"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 1126.30,
+					"magnitudeUnit": "acres",
+					"date": "2026-11-24T08:15:00Z",
+					"type": "Point", 
+							"coordinates": [ -88.5082286, 42.8927838 ]
+							}
+
+						
+			]
+		},
+
+			{
 			"id": "EONET_26661",
 			"title": "Wildfire Little Ridge, Highland, Virginia",
             "description": "12 Miles SW from Monterey, VA",
@@ -3295,108 +3397,6 @@
 					"date": "2026-09-14T11:03:00Z",
 					"type": "Point", 
 							"coordinates": [ -109.720126, 34.191317 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24714",
-			"title": "Prescribed Fire D7 Brushy Mtn South RX, Apache, Arizona",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24714",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-AZASF-000944"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 887.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T11:01:00Z",
-					"type": "Point", 
-							"coordinates": [ -109.811902, 34.127578 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24716",
-			"title": "Prescribed Fire D7 Arab RX, Apache, Arizona",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24716",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-AZASF-000943"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 674.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T10:57:00Z",
-					"type": "Point", 
-							"coordinates": [ -109.725244, 34.210496 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24712",
-			"title": "Prescribed Fire D7 Apprentice RX, Apache, Arizona",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24712",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-AZASF-000942"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 2375.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T10:52:00Z",
-					"type": "Point", 
-							"coordinates": [ -109.821408, 34.183939 ]
 							}
 
 						

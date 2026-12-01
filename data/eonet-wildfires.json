@@ -4,6 +4,108 @@
 	"link": "https://eonet.gsfc.nasa.gov/api/v3/categories/8",
 	"events": [
 		{
+			"id": "EONET_26791",
+			"title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "5 Miles SE from Piedmont, AL",
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000537"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 567.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-11-25T10:43:00Z",
+					"type": "Point", 
+							"coordinates": [ -85.567703, 33.877067 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_26792",
+			"title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "11 Miles NE from Oxford, MS",
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000751"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 563.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-11-24T10:44:00Z",
+					"type": "Point", 
+							"coordinates": [ -89.405333, 34.478889 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_26793",
+			"title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3541"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 1126.30,
+					"magnitudeUnit": "acres",
+					"date": "2026-11-24T08:15:00Z",
+					"type": "Point", 
+							"coordinates": [ -88.5082286, 42.8927838 ]
+							}
+
+						
+			]
+		},
+
+			{
 			"id": "EONET_26661",
 			"title": "Wildfire Little Ridge, Highland, Virginia",
             "description": "12 Miles SW from Monterey, VA",
@@ -1595,108 +1697,6 @@
 					"date": "2026-10-10T14:58:00Z",
 					"type": "Point", 
 							"coordinates": [ -114.102967, 42.337217 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_25233",
-			"title": "Wildfire PK, Sheridan, Wyoming",
-            "description": "10 Miles W from Sheridan, WY",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25233",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-WYSHX-000391"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 1645.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-10-09T19:26:00Z",
-					"type": "Point", 
-							"coordinates": [ -107.2199, 44.7516 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_25232",
-			"title": "Wildfire CYRUS, Kern, California",
-            "description": "4 Miles SE from KERNVILLE, CA",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25232",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-CASQF-001695"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 543.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-10-09T17:15:00Z",
-					"type": "Point", 
-							"coordinates": [ -118.418, 35.69875 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_25234",
-			"title": "Prescribed Fire Bridger Trail Unit - KPERP Rx NKRD CY26, Coconino, Arizona",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25234",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-AZKNF-001107"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 5019.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-10-09T11:49:00Z",
-					"type": "Point", 
-							"coordinates": [ -112.185988, 36.73752 ]
 							}
 
 						
