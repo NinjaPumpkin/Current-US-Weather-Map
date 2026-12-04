@@ -4,6 +4,108 @@
 	"link": "https://eonet.gsfc.nasa.gov/api/v3/categories/8",
 	"events": [
 		{
+			"id": "EONET_26866",
+			"title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000541"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 620.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-02T08:15:00Z",
+					"type": "Point", 
+							"coordinates": [ -86.753737, 31.0263 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_26865",
+			"title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 747.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-01T10:16:00Z",
+					"type": "Point", 
+							"coordinates": [ -118.710841, 42.936235 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_26867",
+			"title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26867",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000438"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 1297.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-01T08:58:00Z",
+					"type": "Point", 
+							"coordinates": [ -95.249783, 29.156017 ]
+							}
+
+						
+			]
+		},
+
+			{
 			"id": "EONET_26791",
 			"title": "Wildfire Dugger, Cleburne, Alabama",
             "description": "5 Miles SE from Piedmont, AL",
@@ -1595,108 +1697,6 @@
 					"date": "2026-10-14T10:42:00Z",
 					"type": "Point", 
 							"coordinates": [ -111.65, 35.016667 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_25311",
-			"title": "Prescribed Fire Jane 102 RX, Harney, Oregon",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25311",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-ORMAF-002746"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 3000.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-10-13T10:24:00Z",
-					"type": "Point", 
-							"coordinates": [ -118.766432, 44.025847 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_25312",
-			"title": "Prescribed Fire SRF 2026 Rx Implementation, Humboldt, California",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25312",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-CASRF-000982"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 500.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-10-12T16:27:00Z",
-					"type": "Point", 
-							"coordinates": [ -123.540573, 41.300685 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_25238",
-			"title": "Wildfire Buckhorn 2, Cassia, Idaho",
-            "description": "12 Miles S from Murtaugh, ID",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25238",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-IDTFD-000268"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 2000.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-10-10T14:58:00Z",
-					"type": "Point", 
-							"coordinates": [ -114.102967, 42.337217 ]
 							}
 
 						

@@ -3,5 +3,137 @@
 	"description": "Related to the atmospheric aspect of storms (hurricanes, cyclones, tornadoes, etc.). Results of storms may be included under floods, landslides, etc.",
 	"link": "https://eonet.gsfc.nasa.gov/api/v3/categories/10",
 	"events": [
-	]
+		{
+			"id": "EONET_26868",
+			"title": "Tropical Cyclone Xavier",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+			"closed": null,
+				"categories": [
+					{
+					"id": "severeStorms",
+					"title": "Severe Storms"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "JTWC",
+					"url": "https://www.metoc.navy.mil/jtwc/products/sh0627.tcw"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 35.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-03T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 175.6, -9.9 ]
+							},
+
+							{
+							"magnitudeValue": 45.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-03T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 174.8, -10.3 ]
+							},
+
+							{
+							"magnitudeValue": 45.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 174.1, -10.7 ]
+							},
+
+							{
+							"magnitudeValue": 40.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 172.7, -10.9 ]
+							},
+
+							{
+							"magnitudeValue": 40.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 171.5, -11.2 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_26869",
+			"title": "Tropical Cyclone Bertrand",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+			"closed": null,
+				"categories": [
+					{
+					"id": "severeStorms",
+					"title": "Severe Storms"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "JTWC",
+					"url": "https://www.metoc.navy.mil/jtwc/products/sh0527.tcw"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 40.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-03T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 91.1, -5.9 ]
+							},
+
+							{
+							"magnitudeValue": 45.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-03T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 90, -5.9 ]
+							},
+
+							{
+							"magnitudeValue": 60.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-03T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 89.3, -5.8 ]
+							},
+
+							{
+							"magnitudeValue": 75.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 88.4, -5.9 ]
+							},
+
+							{
+							"magnitudeValue": 85.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 87.8, -5.4 ]
+							}
+
+						
+			]
+		}
+
+		]
 }
