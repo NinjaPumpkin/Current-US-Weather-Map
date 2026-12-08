@@ -225,6 +225,38 @@
 					"date": "2026-12-06T18:00:00Z",
 					"type": "Point", 
 							"coordinates": [ 83.3, -4.8 ]
+							},
+
+							{
+							"magnitudeValue": 100.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-07T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 83.4, -4.5 ]
+							},
+
+							{
+							"magnitudeValue": 110.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-07T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 83.3, -4.6 ]
+							},
+
+							{
+							"magnitudeValue": 110.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-07T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 83.2, -5.1 ]
+							},
+
+							{
+							"magnitudeValue": 120.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-07T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 82.8, -5.5 ]
 							}
 
 						
