@@ -5,7 +5,7 @@
 	"events": [
 		{
 			"id": "EONET_26968",
-			"title": "Tropical Cyclone 06B",
+			"title": "Tropical Cyclone Kaani",
             "description": null,
 			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
 			"closed": null,
@@ -47,6 +47,30 @@
 					"date": "2026-12-08T18:00:00Z",
 					"type": "Point", 
 							"coordinates": [ 79.6, 3.3 ]
+							},
+
+							{
+							"magnitudeValue": 45.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-09T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 79.1, 2.8 ]
+							},
+
+							{
+							"magnitudeValue": 45.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-09T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 78.9, 1.4 ]
+							},
+
+							{
+							"magnitudeValue": 50.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-09T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 78.1, 1.4 ]
 							}
 
 						
@@ -339,6 +363,30 @@
 					"date": "2026-12-08T18:00:00Z",
 					"type": "Point", 
 							"coordinates": [ 80.4, -6.9 ]
+							},
+
+							{
+							"magnitudeValue": 130.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-09T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 80.1, -7.1 ]
+							},
+
+							{
+							"magnitudeValue": 130.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-09T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 79.8, -7.4 ]
+							},
+
+							{
+							"magnitudeValue": 120.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-09T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 79.6, -7.5 ]
 							}
 
 						
