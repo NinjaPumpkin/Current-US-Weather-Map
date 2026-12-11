@@ -4,6 +4,142 @@
 	"link": "https://eonet.gsfc.nasa.gov/api/v3/events",
 	"events": [
 		{
+			"id": "EONET_27005",
+			"title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 1088.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-08T12:38:00Z",
+					"type": "Point", 
+							"coordinates": [ -117.531232, 48.808126 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_27006",
+			"title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 1094.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-07T09:39:00Z",
+					"type": "Point", 
+							"coordinates": [ -95.2637, 29.15425 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_27008",
+			"title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27008",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 825.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-03T12:56:00Z",
+					"type": "Point", 
+							"coordinates": [ -117.212877, 48.44989 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_27009",
+			"title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27009",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 2241.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-02T16:21:00Z",
+					"type": "Point", 
+							"coordinates": [ -83.505467, 37.0913 ]
+							}
+
+						
+			]
+		},
+
+			{
 			"id": "EONET_26866",
 			"title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
             "description": null,
@@ -326,6 +462,40 @@
 					{
 					"id": "IRWIN",
 					"url": "https://irwin.doi.gov/observer/incidents/2026-TXHGR-000422"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 1016.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-11-18T09:44:00Z",
+					"type": "Point", 
+							"coordinates": [ -95.80795, 28.762433 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_27007",
+			"title": "Prescribed Fire BBR FY 27 Hunter RX, Matagorda, Texas",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27007",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-TXBBR-000422"
 				}
 
 						
@@ -3227,176 +3397,6 @@
 					"date": "2026-09-14T18:19:00Z",
 					"type": "Point", 
 							"coordinates": [ -97.653304, 31.848649 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24474",
-			"title": "Wildfire Atoka Lake, Atoka, Oklahoma",
-            "description": "2 Miles NE from Atoka, OK",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24474",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-261105"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 727.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T17:55:00Z",
-					"type": "Point", 
-							"coordinates": [ -96.1063889, 34.4136111 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24475",
-			"title": "Wildfire Tram Trail, Pushmataha, Oklahoma",
-            "description": "6 Miles NE from Rattan, OK",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24475",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-261089"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 660.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T16:52:00Z",
-					"type": "Point", 
-							"coordinates": [ -95.3741667, 34.2822222 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24490",
-			"title": "Wildfire Bunker Fire, Calhoun, Arkansas",
-            "description": "2 Miles E from East Camden, AR",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24490",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-ARARS-100236"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 2832.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T14:22:00Z",
-					"type": "Point", 
-							"coordinates": [ -92.5862323, 33.5744871 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24477",
-			"title": "Wildfire Black Kettle, Roger Mills, Oklahoma",
-            "description": "4 Miles SE from Roll, OK",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24477",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-261103"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 1526.50,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T13:07:00Z",
-					"type": "Point", 
-							"coordinates": [ -99.6561111, 35.7588889 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24487",
-			"title": "Wildfire Davis Coulee, Big Horn, Montana",
-            "description": "9 Miles SW from Crow Agency, MT",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24487",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-MTCRA-261393"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 15470.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T11:43:00Z",
-					"type": "Point", 
-							"coordinates": [ -107.6275, 45.5398 ]
 							}
 
 						
