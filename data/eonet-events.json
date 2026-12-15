@@ -4,6 +4,74 @@
 	"link": "https://eonet.gsfc.nasa.gov/api/v3/events",
 	"events": [
 		{
+			"id": "EONET_27140",
+			"title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "17 Miles N from Yuma, AZ",
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 908.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-11T07:03:00Z",
+					"type": "Point", 
+							"coordinates": [ -114.455283, 32.871133 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_27141",
+			"title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001073"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 515.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-10T11:47:00Z",
+					"type": "Point", 
+							"coordinates": [ -117.206955, 48.41652 ]
+							}
+
+						
+			]
+		},
+
+			{
 			"id": "EONET_27005",
 			"title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
             "description": null,
@@ -31,6 +99,40 @@
 					"date": "2026-12-08T12:38:00Z",
 					"type": "Point", 
 							"coordinates": [ -117.531232, 48.808126 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_27142",
+			"title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27142",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001966"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 687.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-08T11:07:00Z",
+					"type": "Point", 
+							"coordinates": [ -106.603477, 37.509806 ]
 							}
 
 						
@@ -3295,108 +3397,6 @@
 					"date": "2026-09-15T14:12:00Z",
 					"type": "Point", 
 							"coordinates": [ -98.93066189, 32.42654762 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24484",
-			"title": "Wildfire DOME, Mariposa, California",
-            "description": "1 Miles N from Wawona, CA",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24484",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-CAYNP-000100"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 1177.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-15T11:29:00Z",
-					"type": "Point", 
-							"coordinates": [ -119.616167, 37.5662 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24502",
-			"title": "Wildfire Bunker Fire, Calhoun, Arkansas",
-            "description": "2 Miles E from East Camden, AR",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24502",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-ARARS-000000"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 2338.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-15T02:47:00Z",
-					"type": "Point", 
-							"coordinates": [ -92.5861667, 33.5743333 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24473",
-			"title": "Wildfire Hydra, Bosque, Texas",
-            "description": "3 Miles S from Meridian, TX",
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24473",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-268545"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 1100.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-14T18:19:00Z",
-					"type": "Point", 
-							"coordinates": [ -97.653304, 31.848649 ]
 							}
 
 						
