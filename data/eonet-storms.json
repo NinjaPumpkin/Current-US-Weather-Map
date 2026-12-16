@@ -127,6 +127,38 @@
 					"date": "2026-12-14T18:00:00Z",
 					"type": "Point", 
 							"coordinates": [ -165.5, -10.9 ]
+							},
+
+							{
+							"magnitudeValue": 75.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-15T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -165.8, -11.1 ]
+							},
+
+							{
+							"magnitudeValue": 70.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-15T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -165.8, -11.3 ]
+							},
+
+							{
+							"magnitudeValue": 70.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-15T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -165.6, -11.6 ]
+							},
+
+							{
+							"magnitudeValue": 65.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-15T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -165.5, -11.8 ]
 							}
 
 						
@@ -667,6 +699,38 @@
 					"date": "2026-12-15T00:00:00Z",
 					"type": "Point", 
 							"coordinates": [ 67.6, -18.9 ]
+							},
+
+							{
+							"magnitudeValue": 80.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-15T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 67.6, -19.9 ]
+							},
+
+							{
+							"magnitudeValue": 65.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-15T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 67.7, -20.4 ]
+							},
+
+							{
+							"magnitudeValue": 65.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-15T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 67.8, -20.9 ]
+							},
+
+							{
+							"magnitudeValue": 60.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-16T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 67.9, -21.2 ]
 							}
 
 						
