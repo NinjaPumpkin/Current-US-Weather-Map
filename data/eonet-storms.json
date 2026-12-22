@@ -3,5 +3,39 @@
 	"description": "Related to the atmospheric aspect of storms (hurricanes, cyclones, tornadoes, etc.). Results of storms may be included under floods, landslides, etc.",
 	"link": "https://eonet.gsfc.nasa.gov/api/v3/categories/10",
 	"events": [
-	]
+		{
+			"id": "EONET_27376",
+			"title": "Tropical Cyclone 08P",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+			"closed": null,
+				"categories": [
+					{
+					"id": "severeStorms",
+					"title": "Severe Storms"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "JTWC",
+					"url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 35.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-22T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -147.0, -10.3 ]
+							}
+
+						
+			]
+		}
+
+		]
 }
