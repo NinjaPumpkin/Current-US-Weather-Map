@@ -4,6 +4,40 @@
 	"link": "https://eonet.gsfc.nasa.gov/api/v3/events",
 	"events": [
 		{
+			"id": "EONET_27375",
+			"title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 939.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-19T11:11:00Z",
+					"type": "Point", 
+							"coordinates": [ -93.79166667, 31.12416667 ]
+							}
+
+						
+			]
+		},
+
+			{
 			"id": "EONET_27297",
 			"title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
             "description": null,
@@ -3363,40 +3397,6 @@
 					"date": "2026-09-16T13:01:00Z",
 					"type": "Point", 
 							"coordinates": [ -120.025216, 39.394425 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_24499",
-			"title": "Prescribed Fire RX CALV BU 104-108, Vernon, Louisiana",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24499",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-LAKIF-000378"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 878.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-09-16T09:08:00Z",
-					"type": "Point", 
-							"coordinates": [ -93.164867, 30.957333 ]
 							}
 
 						
