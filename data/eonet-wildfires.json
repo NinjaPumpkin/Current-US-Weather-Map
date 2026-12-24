@@ -174,6 +174,74 @@
 		},
 
 			{
+			"id": "EONET_27421",
+			"title": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27421",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001976"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 579.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-15T10:30:00Z",
+					"type": "Point", 
+							"coordinates": [ -106.524031, 38.001956 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_27422",
+			"title": "Prescribed Fire RX - Spruce Stewardship Sub 1, Saguache, Colorado",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27422",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001975"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 774.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-14T12:10:00Z",
+					"type": "Point", 
+							"coordinates": [ -106.37187, 38.032249 ]
+							}
+
+						
+			]
+		},
+
+			{
 			"id": "EONET_27140",
 			"title": "Wildfire Marsh 2, Yuma, Arizona",
             "description": "17 Miles N from Yuma, AZ",
@@ -1629,74 +1697,6 @@
 					"date": "2026-10-28T18:02:00Z",
 					"type": "Point", 
 							"coordinates": [ -89.097783, 31.085833 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_26259",
-			"title": "Prescribed Fire 3R RX - DRUMMOND MP, Stevens, Washington",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26259",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-002228"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 645.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-10-28T11:42:00Z",
-					"type": "Point", 
-							"coordinates": [ -117.533129, 48.402056 ]
-							}
-
-						
-			]
-		},
-
-			{
-			"id": "EONET_25829",
-			"title": "Prescribed Fire Walker Hill 3 Piles RX, Coconino, Arizona",
-            "description": null,
-			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25829",
-			"closed": null,
-				"categories": [
-					{
-					"id": "wildfires",
-					"title": "Wildfires"
-				}
-
-	    				],
-    			"sources": [
-					{
-					"id": "IRWIN",
-					"url": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001563"
-				}
-
-						
-			],
-					"geometry": [
-					{
-							"magnitudeValue": 784.00,
-					"magnitudeUnit": "acres",
-					"date": "2026-10-28T11:22:00Z",
-					"type": "Point", 
-							"coordinates": [ -111.835978, 35.259781 ]
 							}
 
 						
