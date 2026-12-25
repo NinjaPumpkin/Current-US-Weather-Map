@@ -111,6 +111,22 @@
 					"date": "2026-12-24T18:00:00Z",
 					"type": "Point", 
 							"coordinates": [ -148.9, -14.9 ]
+							},
+
+							{
+							"magnitudeValue": 35.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-25T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -148.7, -15.1 ]
+							},
+
+							{
+							"magnitudeValue": 35.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-25T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -148.9, -15.3 ]
 							}
 
 						
